@@ -15,6 +15,11 @@ What are the things to consider when sharding the persistance? Here are some poi
 
 * https://blog.christianposta.com/microservices/do-i-need-an-api-gateway-if-i-have-a-service-mesh/
 
+## Little bit about rate limiting
+
+* https://stripe.com/blog/rate-limiters
+* https://cloud.google.com/architecture/rate-limiting-strategies-techniques
+
 ## Cannery releases, blue/green deployment and A/B testing
 * https://martinfowler.com/bliki/BlueGreenDeployment.html
 * https://martinfowler.com/bliki/CanaryRelease.html
