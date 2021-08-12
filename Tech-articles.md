@@ -11,6 +11,11 @@ What are the things to consider when sharding the persistance? Here are some poi
 * https://medium.com/paypal-tech/application-design-considerations-for-sharding-high-volume-databases-429b9455a6c3
 * http://highscalability.com/blog/2010/10/15/troubles-with-sharding-what-can-we-learn-from-the-foursquare.html
 
+## Cannery releases, blue/green deployment and A/B testing
+* https://martinfowler.com/bliki/BlueGreenDeployment.html
+* https://martinfowler.com/bliki/CanaryRelease.html
+* https://blog.christianposta.com/deploy/blue-green-deployments-a-b-testing-and-canary-releases/
+
 ## Machine learning 
 If you aspire to build career in data science , here is a step by step guide to get there.
 * https://towardsdatascience.com/top-10-resources-to-become-a-data-scientist-in-2020-99a315194701
