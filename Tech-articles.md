@@ -20,6 +20,9 @@ What are the things to consider when sharding the persistance? Here are some poi
 * https://stripe.com/blog/rate-limiters
 * https://cloud.google.com/architecture/rate-limiting-strategies-techniques
 
+## Messaging
+* https://stiller.blog/2020/02/rabbitmq-vs-kafka-an-architects-dilemma-part-1/
+
 ## Cannery releases, blue/green deployment and A/B testing
 * https://martinfowler.com/bliki/BlueGreenDeployment.html
 * https://martinfowler.com/bliki/CanaryRelease.html
