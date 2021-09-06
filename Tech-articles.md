@@ -11,6 +11,11 @@ What are the things to consider when sharding the persistance? Here are some poi
 * https://medium.com/paypal-tech/application-design-considerations-for-sharding-high-volume-databases-429b9455a6c3
 * http://highscalability.com/blog/2010/10/15/troubles-with-sharding-what-can-we-learn-from-the-foursquare.html
 
+## Zookeeper
+How to implement distributed cluster management using zookeeper. 
+https://bikas-katwal.medium.com/zookeeper-introduction-designing-a-distributed-system-using-zookeeper-and-java-7f1b108e236e
+
+
 ## API gateway 
 
 * https://blog.christianposta.com/microservices/do-i-need-an-api-gateway-if-i-have-a-service-mesh/
