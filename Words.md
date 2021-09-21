@@ -1,2 +1,3 @@
-Bloc
-Blurb
+* Bloc
+* Blurb
+* Taxonomy
