@@ -9,3 +9,6 @@ https://mypy.readthedocs.io/en/latest/cheat_sheet_py3.html
 
 # Data class
 https://www.educative.io/edpresso/what-are-data-classes-in-python
+
+# Logging in python 
+https://www.educative.io/edpresso/logging-in-python
