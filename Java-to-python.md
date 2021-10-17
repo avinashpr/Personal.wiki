@@ -12,3 +12,6 @@ https://www.educative.io/edpresso/what-are-data-classes-in-python
 
 # Logging in python 
 https://www.educative.io/edpresso/logging-in-python
+
+# ClassMethod, StaticMethod decorators 
+https://www.tutorialsteacher.com/python/staticmethod-decorator
