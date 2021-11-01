@@ -40,18 +40,19 @@ Leverage the 70/20/10 Learning Model
 * Connectors & Insiders
 * Learning Partners 
 10% Formal Learning examples
-·         LinkedIn Learning
-·         Professional accreditation / certification
-·         Seminars & conferences
-·         Books and articles
-·         Training classes
-·         YouTube & Podcasts 
+* LinkedIn Learning
+* Professional accreditation / certification
+* Seminars & conferences
+* Books and articles
+* Training classes
+* YouTube & Podcasts 
  
 Impatient/Unrealistic – Have the Honest Conversation
 Tips for the conversation:
-·         Ask to Understand
-·         Ask to Explore
-·         Share the facts
+* Ask to Understand
+* Ask to Explore
+* Share the facts
+
 ## External articles
 Few good articles on being a good leader
 * https://www.linkedin.com/pulse/7-things-fabulous-listeners-do-differently-dr-travis-bradberry-1f/?trk=eml-email_series_follow_newsletter_01-hero-1-title_link&midToken=AQGoKNiZHRWvng&fromEmail=fromEmail&ut=05-MP30165PpU1
