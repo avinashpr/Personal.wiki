@@ -17,4 +17,7 @@ https://github.com/donnemartin/system-design-primer
 ## Daily bite website
 https://thedailybyte.dev/
 
+## Applying gooogle
+https://careers.google.com/how-we-hire/ 
+
 
