@@ -37,4 +37,5 @@ https://bikas-katwal.medium.com/zookeeper-introduction-designing-a-distributed-s
 If you aspire to build career in data science , here is a step by step guide to get there.
 * https://towardsdatascience.com/top-10-resources-to-become-a-data-scientist-in-2020-99a315194701
 
-
+## System design 
+* https://workat.tech/system-design/article/best-engineering-blogs-articles-videos-system-design-tvwa05b8bzzr
