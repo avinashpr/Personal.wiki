@@ -39,3 +39,10 @@ If you aspire to build career in data science , here is a step by step guide to 
 
 ## System design 
 * https://workat.tech/system-design/article/best-engineering-blogs-articles-videos-system-design-tvwa05b8bzzr
+
+## Web application scaling
+* http://venkateshcm.com/2014/05/Architecture-Issues-Scaling-Web-Applications/
+* http://venkateshcm.com/2014/06/Web-Application-Cache/
+* https://msdn.microsoft.com/en-us/library/ee658099.aspx
+* https://docs.microsoft.com/en-us/azure/architecture/patterns/index-table
+* https://docs.microsoft.com/en-us/azure/architecture/patterns/sharding
