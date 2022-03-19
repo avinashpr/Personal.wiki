@@ -20,4 +20,7 @@ https://thedailybyte.dev/
 ## Applying gooogle
 https://careers.google.com/how-we-hire/ 
 
+##System design
+https://arpitbhayani.me/blogs/read-your-write-consistency
+
 
