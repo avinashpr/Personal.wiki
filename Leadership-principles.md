@@ -1,6 +1,8 @@
 ## Story telling 
 ##  Taking risks
 ## Being a multiplier
+## Writing skills
+https://www.heinrichhartmann.com/posts/writing/?utm_source=tldrnewsletter
 ## Linkedin training
 The 3 Types of Conversations:
 * Looking Back: Performance
